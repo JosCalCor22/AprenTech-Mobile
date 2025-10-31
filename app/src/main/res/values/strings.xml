@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">AprenTech</string>
+    <string name="ingresar">Ingresar</string>
+    <string name="Password">Contraseña</string>
+    <string name="Welcome">Bienvenido a AprenTech</string>
+    <string name="Email">Correo Electrónico</string>
+</resources>
